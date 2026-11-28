@@ -1,0 +1,13 @@
+{
+  "riot_api_key": "PEGA-AQUI-TU-CLAVE-RGAPI",
+  "platform": "la2",
+  "region": "americas",
+  "tiers": ["challenger", "grandmaster", "master"],
+  "max_players": 300,
+  "matches_per_player": 20,
+  "min_patch": "",
+  "lockfile_path": "",
+  "top_n": 5,
+  "min_games": 20,
+  "only_owned": true
+}

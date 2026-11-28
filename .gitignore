@@ -1,0 +1,6 @@
+# Contiene la clave de la API de Riot: nunca subirlo
+config.json
+# Partidas descargadas y caché
+data/
+__pycache__/
+*.pyc
